@@ -1,0 +1,9 @@
+{
+  "UUID": "000000000000001",
+  "id": "EMP001",
+  "ACTION": "set",
+  "data": {
+    "telefono": "555-6789",
+    "web": "www.empresaactualizada.com"
+  }
+}
